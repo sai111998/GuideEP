@@ -1,0 +1,12 @@
+{
+    "authInfo": {
+      "providers": [
+        {
+          "type": "oidc",
+          "domain": "clerk.cute-catfish-63.clerk.accounts.dev",
+          "applicationID": "convex"
+        }
+      ]
+    }
+  }
+  
